@@ -2,6 +2,15 @@
 1. Clone the project
  - git clone <your-repo-url>
  - cd your-project
+ - 
+ - 
+ - - Generate a requirements.txt
+ - - - source venv/bin/activate
+ - - - pip freeze > requirements.txt
+ - can delete old virtual environment
+ - - - deactivate
+ - 
+ - 
 2. Create a new virtual environment (on the new PC)
  - python -m venv venv
  - source venv/bin/activate # Linux and Mac
@@ -9,9 +18,13 @@
 3. Install dependencies (MOST IMPORTANT)
  - pip install -r requirements.txt
 4. Run Django
+ - pip install django # if not installed Django
  - python manage.py migrate
  - python manage.py runserver
+ - can port change here: venv/lib/python3.12/site-packages/django/core/management/commands/runserver.py as default_port
+<!-- need to be add this line into pc -->
 
+- sudo apt install python3.12-venv
 
 # vertual environment
 - Dependency Isolation
